@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoLife+</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>EcoLife+</h1>
+        <p>Your daily companion for sustainable living</p>
+    </header>
+
+    <div class="container">
+        <div class="nav-tabs">
+            <a href="#" class="nav-tab active" data-target="home">Home</a>
+            <a href="#" class="nav-tab" data-target="challenge">Daily Challenge</a>
+            <a href="#" class="nav-tab" data-target="water">Water Tracker</a>
+            <a href="#" class="nav-tab" data-target="air">AirCare</a>
+            <a href="#" class="nav-tab" data-target="gallery">Eco Gallery</a>
+            <a href="#" class="nav-tab" data-target="profile">Profile</a>
+        </div>
+
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="card">
+                <h2 class="card-title">Welcome to EcoLife+</h2>
+                <p class="card-content">Join us in making the world a greener place, one small step at a time. Track your eco-friendly habits, complete challenges, and earn rewards!</p>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3 class="card-title">Daily Challenge</h3>
+                    <p>Complete today's eco challenge and earn points!</p>
+                    <a href="#" class="btn mt-1">View Challenge</a>
+</div>
+                <div class="card">
+                    <h3 class="card-title">Water Tracker</h3>
+                    <p>Monitor your daily water consumption.</p>
+                    <a href="#" class="btn btn-secondary mt-1">Track Now</a>
+</div>
+                <div class="card">
+                    <h3 class="card-title">AirCare</h3>
+                    <p>Check your local air quality index.</p>
+                    <a href="#" class="btn btn-accent mt-1">Check AQI</a>
+</div>
+            </div>
+        </section>
+
+        <!-- Daily Challenge Section -->
+        <section id="challenge" class="section">
+            <div class="card">
+                <h2 class="card-title">Today's Eco Challenge</h2>
+                <p class="card-content">Use a reusable bottle today instead of single-use plastic!</p>
+                
+                <div class="input-group">
+                    <label class="input-label">Upload your proof</label>
+                    <div style="border: 2px dashed #E0E0E0; border-radius: var(--radius); padding: 2rem; text-align: center; margin: 1rem 0; cursor: pointer;">
+                        <p>Click to upload photo</p>
+                    </div>
+                </div>
+                <button class="btn btn-disabled w-full">Complete Task</button>
+<div class="stats-box">
+                    <div class="stat-item">
+                    <div class="stat-value">5 🔥</div>
+                    <div class="stat-label">Day Streak</div>
+</div>
+                    <div class="stat-item">
+                    <div class="stat-value">120 🌱</div>
+                    <div class="stat-label">Eco Points</div>
+</div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2 class="card-title">Eco Gallery</h2>
+                <div class="grid">
+                    <div class="grid-item">Photo 1</div>
+                    <div class="grid-item">Photo 2</div>
+                    <div class="grid-item">Photo 3</div>
+                    <div class="grid-item">+ Add More</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Water Tracker Section -->
+        <section id="water" class="section">
+            <div class="card">
+                <h2 class="card-title">Water Usage Tracker</h2>
+                
+                <div class="input-group">
+                    <label class="input-label">Shower/Bath (minutes)</label>
+                    <input type="text" class="input-field" placeholder="e.g. 10" value="15">
+                </div>
+                
+                <div class="input-group">
+                    <label class="input-label">Drinking (glasses)</label>
+                    <input type="text" class="input-field" placeholder="e.g. 5" value="8">
+                </div>
+                
+                <div class="input-group">
+                    <label class="input-label">Cooking (liters)</label>
+                    <input type="text" class="input-field" placeholder="e.g. 2" value="3">
+                </div>
+                
+                <div class="input-group">
+                    <label class="input-label">Cleaning (liters)</label>
+                    <input type="text" class="input-field" placeholder="e.g. 5" value="10">
+                </div>
+                <button class="btn w-full my-4">Calculate Water Usage</button>
+<div class="progress-circle">
+                    <div class="progress-text">36L</div>
+                </div>
+                <p class="text-center my-4 font-medium">Total Water Used: 36 Liters</p>
+</div>
+            
+            <div class="card">
+                <h2 class="card-title">Water Saving Tips</h2>
+                
+                <div class="tip-box">
+                    <h3 class="tip-title">Reduce shower time</h3>
+                    <p>Cutting your shower time by just 2 minutes can save up to 20 liters of water!</p>
+                </div>
+                
+                <div class="tip-box">
+                    <h3 class="tip-title">Turn off tap while brushing</h3>
+                    <p>This simple habit can save up to 8 liters of water per brushing.</p>
+                </div>
+                
+                <div class="tip-box">
+                    <h3 class="tip-title">Fix leaks promptly</h3>
+                    <p>A dripping tap can waste up to 20 liters of water per day.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AirCare Section -->
+        <section id="air" class="section">
+            <div class="card">
+                <h2 class="card-title">AirCare</h2>
+                
+                <div class="input-group">
+                    <label class="input-label">Enter your location</label>
+                    <input type="text" class="input-field" placeholder="City or ZIP code" value="New York">
+                </div>
+                
+                <button class="btn" style="width: 100%; margin: 1rem 0;">Check Air Quality</button>
+                
+                <div class="aqi-card aqi-moderate">
+                <h3 class="mb-2">Air Quality Index</h3>
+                <p class="text-5xl font-bold my-2">120</p>
+                <p class="font-semibold">Moderate</p>
+</div>
+                
+                <div class="card">
+                    <h3 class="card-title">Health Recommendations</h3>
+                    <ul class="pl-6 leading-loose">
+<li>Sensitive groups should consider reducing prolonged outdoor exertion</li>
+                        <li>Keep plants near windows to help filter indoor air</li>
+                        <li>Use air purifiers if available</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eco Gallery Section -->
+        <section id="gallery" class="section">
+            <div class="card">
+                <h2 class="card-title">Eco Proof Gallery</h2>
+                <p class="card-content">Share your eco-friendly actions and inspire others!</p>
+                
+                <div class="grid">
+                    <div class="grid-item">Your Reusable Cup</div>
+                    <div class="grid-item">Bike to Work</div>
+                    <div class="grid-item">Meat-Free Meal</div>
+                    <div class="grid-item">Garden Harvest</div>
+                    <div class="grid-item">Recycling Bin</div>
+                    <div class="grid-item">Solar Panels</div>
+                </div>
+                <button class="btn w-full mt-4">Upload Your Eco Proof</button>
+</div>
+        </section>
+
+        <!-- Profile Section -->
+        <section id="profile" class="section">
+            <div class="profile-header">
+                <div class="profile-avatar">EG</div>
+                <h2>Ekansh Gupta</h2>
+                <p>Eco Warrior</p>
+            </div>
+            
+            <div class="card">
+                <h2 class="card-title">Eco Points</h2>
+                <div class="progress-circle" style="background: conic-gradient(var(--primary) 75%, #E0E0E0 0);">
+                    <div class="progress-text">1,240</div>
+                </div>
+                <p class="text-center my-4 font-medium">Level: Green Champion</p>
+</div>
+            
+            <div class="card">
+                <h2 class="card-title">Badges</h2>
+                <div>
+                    <span class="badge badge-gold">Water Saver</span>
+                    <span class="badge badge-silver">Air Protector</span>
+                    <span class="badge badge-bronze">Recycler</span>
+                    <span class="badge badge-silver">Eco Shopper</span>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2 class="card-title">Weekly Report</h2>
+                <div class="stats-box">
+                    <div class="stat-item">
+                    <div class="stat-value">5/7 ✅</div>
+<div class="stat-label">Tasks Completed</div>
+                    </div>
+                    <div class="stat-item">
+                    <div class="stat-value">85L 💧</div>
+<div class="stat-label">Water Saved</div>
+                    </div>
+                    <div class="stat-item">
+                    <div class="stat-value">95 🌬️</div>
+<div class="stat-label">Avg AQI</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2025 EcoLife+ | Making sustainability simple</p>
+    </footer>
+
+    <script>
+        // Simple tab navigation without page reload
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.nav-tab');
+            const sections = document.querySelectorAll('.section');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Remove active class from all tabs and sections
+                    tabs.forEach(t => t.classList.remove('active'));
+                    sections.forEach(s => s.classList.remove('active'));
+                    
+                    // Add active class to clicked tab and corresponding section
+                    this.classList.add('active');
+                    const target = this.getAttribute('data-target');
+                    document.getElementById(target).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
